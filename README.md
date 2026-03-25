@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Cursor AI Setup — 
 
-## Getting Started
+### ধাপ ১ — Download করো
+👉 [cursor.com](https://cursor.com) এ যাও → **Download for Windows** বাটনে ক্লিক করো
+![cursor.com](/public/Img/cursorai.png)
 
-First, run the development server:
+### ধাপ ২ — Install করো
+- Download হওয়া `.exe` ফাইলে **double click** করো
+- Install হয়ে অটোমেটিক খুলবে
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### ধাপ ৩ — Account খোলো
+- **Sign Up** করো Google বা GitHub দিয়ে
+- Plan জিজ্ঞেস করলে **Free** সিলেক্ট করো
+
+### ধাপ ৪ — VS Code settings import করো (Optional)
+Cursor জিজ্ঞেস করবে —
+> *"Import from VS Code?"*
+
+আগে VS Code ব্যবহার করলে **Yes** দাও — সব extension, theme আসবে।
+
+### ধাপ ৫ — Project খোলো
+```
+File → Open Folder → তোমার Next.js project ফোল্ডার সিলেক্ট করো
+```
+Folder ke tene cursor tools e daw
+![](/public/Img/cursoraitools.png)
+
+### ধাপ ৬ — AI Model সেট করো
+```
+Cursor Settings → Models → claude-3.5-sonnet সিলেক্ট করো
+```
+এটা সবচেয়ে ভালো কাজ করে।
+![](/public/Img/settings.png)
+![](/public/Img/model.png)
+
+---
+
+## Project-এ Cursor কীভাবে Use করবে
+
+### 🔹 Ctrl+L — AI Chat
+যেকোনো প্রশ্ন বা কাজ বলো:
+```
+@CLAUDE.md create a login API route with prisma
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 🔹 Ctrl+K — কোড লেখা/এডিট
+কোনো ফাইলের ভেতরে কার্সর রেখে চাপো:
+```
+create a prisma query to get all users
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 🔹 Ctrl+I — পুরো Project জুড়ে কাজ
+বড় কাজের জন্য, যেমন:
+```
+@CLAUDE.md add authentication to my project
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 💡 CLAUDE.md সবসময় mention করো
+Cursor-এ কাজ করার সময় প্রতিটা prompt-এ `@CLAUDE.md` লিখলে AI তোমার project সম্পর্কে জেনে সঠিক কোড লিখবে:
+```
+@CLAUDE.md create a user registration API with prisma and postgresql
+```
